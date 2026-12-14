@@ -12,6 +12,13 @@
     --color-border: #d1d5db;
 }
 
+#menu-toggle { display: inline-block; }
+.menu { display: none; flex-direction: column; } 
+.menu.aperto { display: flex; }
+@media (min-width: 768px) { #menu-toggle { display: none; }
+    .menu { display: flex; flex-direction: row; }
+}
+
 body {
     background-color: var(--color-background);
     color: var(--color-text);
