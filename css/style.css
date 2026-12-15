@@ -1,5 +1,5 @@
 :root {
-    --color-background: #f3f4f6;
+    --color-background: rgb(255, 249, 237);
     --color-surface: #fff;
 
     --color-text: #397fa2;
@@ -15,7 +15,8 @@
 #menu-toggle { display: inline-block; }
 .menu { display: none; flex-direction: column; } 
 .menu.aperto { display: flex; }
-@media (min-width: 768px) { #menu-toggle { display: none; }
+@media (min-width: 992px) { 
+    #menu-toggle { display: none; }
     .menu { display: flex; flex-direction: row; }
 }
 
@@ -26,31 +27,45 @@ body {
 }
 
 header {
-    background-color: var(--color-text);
-    text-align: left;
-    color: var(--color-text-light);
+    background-color: var(--color-menu);
+    text-align: center;
+    color: var(--color-text);
     padding: 20px 20px;
-    position: sticky;
-    top: 0;
+    border-radius: 20px;
 
     display: flex; 
     justify-content: space-between;
     align-items: center;
 }
 
-nav {
-    display: flex;
-    gap: 20px;
+header h1 {
+    
+}
+header img {
+    width: 50px;
 }
 
-nav a {
+header nav {
+    display: flex;
     text-decoration: none;
+    
+}
+
+header nav ul li a {
+    text-decoration: none;
+    padding: 20px 20px;
+    color: var(--color-background);
+}
+
+ul {
+    list-style-type: none;
 }
 
 footer {
     color: #fff;
     background-color: var(--color-menu);
     padding: 20px 20px;
+    border-radius: 20px;
 }
 
 footer p {
