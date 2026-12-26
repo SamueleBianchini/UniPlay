@@ -49,6 +49,10 @@ header {
     align-items: center;
 }
 
+main {
+    width: 100%;
+}
+
 header h1 {
     margin: 0;
 }
@@ -98,13 +102,33 @@ footer p {
 
 table {
     border: solid 2px var(--color-menu);
-    padding: 10px;
+    padding: 10px 4%;
     border-radius: 20px;
     background-color: var(--color-table-background);
+    width: 100%;
 }
 
 table thead th {
     border: solid 2px var(--color-menu);
     padding: 5px;
     background-color: #fff;
+    width: 15%;
+    font-size: large;
+    font-weight: 800;
+}
+
+table tr th {
+    /* This will be used for the name of the tournaments which is supposed to be a th */
+    border: solid 2px var(--color-menu);
+    padding: 5px;
+    background-color: #fff;
+    width: 16%;
+    font-size: large;
+}
+
+table tr td {
+    border: solid 2px var(--color-menu);
+    padding: 5px;
+    background-color: #fff;
+    width: 15%;
 }
