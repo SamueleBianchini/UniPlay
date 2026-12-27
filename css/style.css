@@ -10,7 +10,10 @@
     --color-primary: #2563eb;
     --color-primary-hover: #1d4ed8;
     --color-border: #d1d5db;
-    --color-table-background:#30b0a2;
+
+    --color-background-storico:#d8eef0;
+    --color-text-storico:#060d3b;
+    --color-background-elements:#50b1ba;
 }
 
 #menu-toggle { display: inline-block; }
@@ -29,6 +32,15 @@
 @media (min-width: 1024px) { 
     #menu-toggle { display: none; }
     .menu { display: flex; flex-direction: row; }
+}
+
+@media (max-width: 600px) {
+    #filtri-storico{
+        grid-template-columns: 1fr;
+    }
+    #azioni-filtri {
+        grid-column: auto;
+    }
 }
 
 body {
@@ -104,7 +116,7 @@ table {
     border: solid 2px var(--color-menu);
     padding: 10px 4%;
     border-radius: 20px;
-    background-color: var(--color-table-background);
+    background-color: var(--color-background-elements);
     width: 100%;
 }
 
@@ -118,10 +130,9 @@ table thead th {
 }
 
 table tr th {
-    /* This will be used for the name of the tournaments which is supposed to be a th */
     border: solid 2px var(--color-menu);
     padding: 5px;
-    background-color: #fff;
+    background-color: var(--color-background);
     width: 16%;
     font-size: large;
 }
@@ -129,6 +140,45 @@ table tr th {
 table tr td {
     border: solid 2px var(--color-menu);
     padding: 5px;
-    background-color: #fff;
+    background-color: var(--color-background);
     width: 15%;
+}
+
+#filtri-storico {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    column-gap: 8%;
+    padding: 20px;
+    border-radius: 12px;
+}
+
+#filtri-storico > div {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+#campo-nome {
+    grid-column: 1 / -1;
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-end;
+}
+
+#sezione-storico {
+    background-color: var(--color-background-storico);
+    padding: 20px 5%;
+    color:var(--color-text-storico);
+}
+
+#filtri-storico > div > button {
+    background-color: var(--color-background-elements);
+    padding: 10px;
+    border: solid 2px var(--color-menu);
+}
+
+#filtri-storico > div > input, #filtri-storico > div > select {
+    padding: 10px;
+    border: solid 2px var(--color-menu);
 }

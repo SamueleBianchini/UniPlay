@@ -17,7 +17,7 @@
             <ul id="menu" class="menu"> 
                 <li> <a href="#come" title="Scopri come funzionano i tornei">Come funziona</a> </li>
                 <li> <a href="#tornei" title="Visualizza i tornei attuali">Tornei attuali</a> </li>
-                <li> <a href="#storico" title="Visualizza i tornei conclusi">Storico tornei</a> </li>
+                <li> <a href="#sezione-storico" title="Visualizza i tornei conclusi">Storico tornei</a> </li>
                 <li> <a href="iscrizione.html" title="Iscrivi la tua squadra">Iscriviti</a> </li>
                 <li> <a href="login.html" title="Organizza tornei">Organizza tornei</a> </li>
             </ul>
@@ -87,48 +87,73 @@
         <p>prova</p>
         <p>prova</p>
         <p>prova</p>
-        <section id="sezione storico">
+        <section id="sezione-storico">
             <h2>Storico Tornei</h2>
             <p>Qui puoi trovare i dati su tutti i tornei già disputati.</p>
-            <div class="filtri tornei">
-                <p>Puoi anche selezionare questi filtri per cercare il torneo che fa per te</p>
-                <form>
-                    <label for="sport">Seleziona lo sport</label>
-                    <select id="sport" name="sport">
-                        <option value="calcio">Calcio</option>
-                        <option value="basket">Basket</option>
-                        <option value="pallavolo">Pallavolo</option>
-                    </select>
+            <div id="sezione-filtri">
+                <form id="filtri-storico">
 
-                    <label for="anno">Seleziona l'anno</label>
-                    <select id="anno" name="anno">
-                        <option value="2020">2020</option>
-                        <option value="2021">2021</option>
-                        <option value="2022">2022</option>
-                        <option value="2023">2023</option>
-                        <option value="2024">2024</option>
-                        <option value="2025">2025</option>
-                        <option value="2026">2026</option>
-                    </select>
+                    <div id="campo-nome">
+                        <label for="nome-torneo">Cerca un torneo specifico</label>
+                        <input type="search" id="nome-torneo" name="nome-torneo" placeholder="Inserisci il nome del torneo...">
+                    </div>
+                    
+                    <div id="campo-sport">
+                        <label for="sport">Seleziona lo sport</label>
+                        <select id="sport" name="sport">
+                            <option value="0">Non specificato</option>
+                            <option value="calcio">Calcio</option>
+                            <option value="basket">Basket</option>
+                            <option value="pallavolo">Pallavolo</option>
+                        </select>
+                    </div>
+                    
+                    <div id="campo-anno">
+                        <label for="anno">Seleziona l'anno</label>
+                        <select id="anno" name="anno">
+                            <option value="0">Non specificato</option>
+                            <option value="2020">2020</option>
+                            <option value="2021">2021</option>
+                            <option value="2022">2022</option>
+                            <option value="2023">2023</option>
+                            <option value="2024">2024</option>
+                            <option value="2025">2025</option>
+                            <option value="2026">2026</option>
+                        </select>
+                    </div>
+                    
+                    <div id="campo-submit">
+                        <button type="submit">Cerca</button>
+                    </div>
+                    
+                    <div id="campo reset">
+                        <button type="reset">Azzera filtri</button>
+                    </div>
+
                 </form>
-                <div class="visualizza storico">
-                    <table class="tabella storico">
-                        <thead>
-                            <th>Nome torneo</th>
-                            <th>Sport</th>
-                            <th>Data inizio</th>
-                            <th>Data conclusione</th>
-                            <th>Sede torneo</th>
-                            <th>Squadra vincitrice</th>
+                <div id="visualizza-storico">
+                    <p id="nessun-risultato" hidden>Nessun torneo corrisponde ai dati inseriti</p>
+                    <table id="tabella storico">
+                        <thead id="testa-tabella-storico">
+                            <tr>
+                                <th scope="col">Nome torneo</th>
+                                <th scope="col">Sport</th>
+                                <th scope="col">Data inizio</th>
+                                <th scope="col">Data conclusione</th>
+                                <th scope="col">Sede torneo</th>
+                                <th scope="col">Squadra vincitrice</th>
+                            </tr>
                         </thead>
-                        <tr>
-                            <th>Calcio a 5 under 21 Cesena</th>
-                            <td>Calcio a 5</td>
-                            <td>01/01/2025</td>
-                            <td>02/02/2025</td>
-                            <td>Cesena</td>
-                            <td>MontesiFanClub</td>
-                        </tr>
+                        <tbody id="corpo-tabella-storico">
+                            <tr>
+                                <th scope="row">Calcio a 5 under 21 Cesena</th>
+                                <td>Calcio a 5</td>
+                                <td>01/01/2025</td>
+                                <td>02/02/2025</td>
+                                <td>Cesena</td>
+                                <td>MontesiFanClub</td>
+                            </tr>
+                        </tbody>
                     </table>
                 </div>
             </div>
