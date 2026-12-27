@@ -15,7 +15,17 @@
 #menu-toggle { display: inline-block; }
 .menu { display: none; flex-direction: column; } 
 .menu.aperto { display: flex; }
-@media (min-width: 992px) { 
+
+@media (min-width: 768px){
+    main img {
+        width: 50%;
+        float: right;
+    }
+    main ol li{
+        width: 50%;
+    }
+}
+@media (min-width: 1024px) { 
     #menu-toggle { display: none; }
     .menu { display: flex; flex-direction: row; }
 }
@@ -60,6 +70,15 @@ header nav ul li a {
 ul {
     list-style-type: none;
 }
+
+main img{
+    max-width: 100%; 
+    height: auto;
+    border-radius:5%;
+}
+main ol li {
+    background: mistyrose;
+}   
 
 footer {
     color: #fff;
