@@ -1,9 +1,11 @@
 console.log("Hello World");
 
-const btnMenu = document.querySelector("#menu-toggle");
-const listMenu = document.querySelector("#menu");
+const toggle = document.querySelector("#menu-toggle");
+const menu = document.querySelector("#menu");
 
-btnMenu.addEventListener("click", () => {
-    const isAperto = menu.classList.toggle("aperto");
+toggle.addEventListener("click", () => {
+    const aperto = menu.classList.toggle("aperto");
     toggle.setAttribute("aria-expanded", String(aperto));
+    toggle.textContent = aperto ? "✕" : "☰ Menu";
+    toggle.setAttribute("aria-label", aperto ? "Chiudi menu" : "Apri menu");
 })
