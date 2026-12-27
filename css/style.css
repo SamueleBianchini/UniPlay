@@ -71,15 +71,19 @@ ul {
     list-style-type: none;
 }
 
-main img{
+main img {
     max-width: 100%; 
     height: auto;
     border-radius:5%;
 }
+
 main ol li {
     background: mistyrose;
 }   
 
+main button a {
+    text-decoration: none;
+}
 footer {
     color: #fff;
     background-color: var(--color-menu);
