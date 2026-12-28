@@ -90,7 +90,7 @@
         <section id="sezione-storico">
             <h2>Storico Tornei</h2>
             <p>Qui puoi trovare i dati su tutti i tornei già disputati.</p>
-            <div id="sezione-filtri">
+            <div id="body-sezione-storico">
                 <form id="filtri-storico">
 
                     <div id="campo-nome">
@@ -126,46 +126,40 @@
                         <button type="submit">Cerca</button>
                     </div>
                     
-                    <div id="campo reset">
+                    <div id="campo-reset">
                         <button type="reset">Azzera filtri</button>
                     </div>
 
                 </form>
                 <div id="visualizza-storico">
                     <p id="nessun-risultato" hidden>Nessun torneo corrisponde ai dati inseriti</p>
-                    <table id="tabella storico">
-                        <thead id="testa-tabella-storico">
-                            <tr>
-                                <th scope="col">Nome torneo</th>
-                                <th scope="col">Sport</th>
-                                <th scope="col">Data inizio</th>
-                                <th scope="col">Data conclusione</th>
-                                <th scope="col">Sede torneo</th>
-                                <th scope="col">Squadra vincitrice</th>
-                            </tr>
-                        </thead>
-                        <tbody id="corpo-tabella-storico">
-                            <tr>
-                                <th scope="row">Calcio a 5 under 21 Cesena</th>
-                                <td>Calcio a 5</td>
-                                <td>01/01/2025</td>
-                                <td>02/02/2025</td>
-                                <td>Cesena</td>
-                                <td>MontesiFanClub</td>
-                            </tr>
-                        </tbody>
-                    </table>
+                    <div id="contenitore-tabella-storico">
+                        <table id="tabella-storico">
+                            <thead id="testa-tabella-storico">
+                                <tr>
+                                    <th scope="col">Nome torneo</th>
+                                    <th scope="col">Sport</th>
+                                    <th scope="col">Data inizio</th>
+                                    <th scope="col">Data conclusione</th>
+                                    <th scope="col">Sede torneo</th>
+                                    <th scope="col">Squadra vincitrice</th>
+                                </tr>
+                            </thead>
+                            <tbody id="corpo-tabella-storico">
+                                <tr>
+                                    <th scope="row">Calcio a 5 under 21 Cesena</th>
+                                    <td>Calcio a 5</td>
+                                    <td>01/01/2025</td>
+                                    <td>02/02/2025</td>
+                                    <td>Cesena</td>
+                                    <td>MontesiFanClub</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
                 </div>
             </div>
         </section>
-        <p>prova</p>
-        <p>prova</p>
-        <p>prova</p>
-        <p>prova</p>
-        <p>prova</p>
-        <p>prova</p>
-        <p>prova</p>
-        <p>prova</p>
     </main>
     <footer><p>UNIPLAY</p></footer>
     

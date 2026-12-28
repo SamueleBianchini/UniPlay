@@ -36,9 +36,11 @@
 
 @media (max-width: 600px) {
     #filtri-storico{
-        grid-template-columns: 1fr;
+        grid-template-columns: minmax(0, 1fr);
+        gap: 20px 8%;
+        padding: 10px;
     }
-    #azioni-filtri {
+    #campo-nome {
         grid-column: auto;
     }
 }
@@ -112,43 +114,54 @@ footer p {
     font-family: Arial, Helvetica, sans-serif;
 }
 
-table {
+#visualizza-storico {
     border: solid 2px var(--color-menu);
     padding: 10px 4%;
     border-radius: 20px;
     background-color: var(--color-background-elements);
-    width: 100%;
+    width: 92%;
 }
 
-table thead th {
+#contenitore-tabella-storico {
+    overflow-x: auto;
+}
+
+#tabella-storico {
+    border-collapse: collapse;
+    min-width: 600px;
+}
+
+#testa-tabella-storico th {
     border: solid 2px var(--color-menu);
     padding: 5px;
-    background-color: #fff;
+    background-color: var(--color-background-storico);
     width: 15%;
     font-size: large;
     font-weight: 800;
+    overflow-wrap: break-word;
 }
 
-table tr th {
+#corpo-tabella-storico th {
     border: solid 2px var(--color-menu);
     padding: 5px;
-    background-color: var(--color-background);
-    width: 16%;
+    background-color: var(--color-background-storico);
+    width: 15%;
     font-size: large;
+    overflow-wrap: break-word;
 }
 
-table tr td {
+#corpo-tabella-storico td {
     border: solid 2px var(--color-menu);
     padding: 5px;
     background-color: var(--color-background);
     width: 15%;
+    overflow-wrap: break-word;
 }
 
 #filtri-storico {
     display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 40px;
-    column-gap: 8%;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 30px 8%;
     padding: 20px;
     border-radius: 12px;
 }
@@ -162,20 +175,24 @@ table tr td {
 #campo-nome {
     grid-column: 1 / -1;
     display: flex;
-    flex-direction: row;
+    flex-direction: column;
     justify-content: flex-end;
 }
 
 #sezione-storico {
     background-color: var(--color-background-storico);
     padding: 20px 5%;
+    border: solid 10px var(--color-menu);
+    border-radius: 20px;
     color:var(--color-text-storico);
+    margin: 8% 0;
 }
 
 #filtri-storico > div > button {
     background-color: var(--color-background-elements);
     padding: 10px;
     border: solid 2px var(--color-menu);
+    font-size: large;
 }
 
 #filtri-storico > div > input, #filtri-storico > div > select {
