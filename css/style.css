@@ -34,17 +34,6 @@
     .menu { display: flex; flex-direction: row; }
 }
 
-@media (max-width: 600px) {
-    #filtri-storico{
-        grid-template-columns: minmax(0, 1fr);
-        gap: 20px 8%;
-        padding: 10px;
-    }
-    #campo-nome {
-        grid-column: auto;
-    }
-}
-
 body {
     background-color: var(--color-background);
     color: var(--color-text);
