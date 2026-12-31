@@ -10,6 +10,7 @@
     --color-primary: #2563eb;
     --color-primary-hover: #1d4ed8;
     --color-border: #d1d5db;
+    --color-button:#174ea1 ;
 
     --color-background-storico:#d8eef0;
     --color-text-storico:#060d3b;
@@ -36,7 +37,7 @@
 }
 
 body {
-    background-color: var(--color-background);
+    background-color: var(--color-background-);
     color: var(--color-text);
     font-family: Arial, Helvetica, sans-serif;
 }
@@ -70,14 +71,14 @@ header nav {
     
 }
 
-header nav ul li a {
+#menu {
+    list-style-type: none;
+}
+
+#menu li a {
     text-decoration: none;
     padding: 20px 20px;
     color: var(--color-background);
-}
-
-ul {
-    list-style-type: none;
 }
 
 main img {
@@ -86,13 +87,37 @@ main img {
     border-radius:5%;
 }
 
-main ol li {
+#sezione-come-funziona ol li {
     background: mistyrose;
 }   
 
-main button a {
+.btn {
+    display: inline-block;
+    text-decoration: none;
+    color: antiquewhite;
+    
+    background: var(--color-button);
+    margin: 10px 50px;
+    border-radius: 9999px;
+    padding: 15px 20px;
+    border-color: var(--color-background);
+    box-shadow: none;
+    cursor: pointer;
+    transition-duration: 0.4s;
+    border: none;
+}
+
+.btn:hover {
+    background-color: var(--color-menu);
+    border-color: var(--color-menu);
+    color: antiquewhite;
+    box-shadow: 1px 1px var(--color-menu);
+}
+
+.btn a {
     text-decoration: none;
 }
+
 footer {
     color: #fff;
     background-color: var(--color-menu);
