@@ -2,7 +2,7 @@
     --color-background: rgb(255, 249, 237);
     --color-surface: #fff;
 
-    --color-text: #397fa2;
+    --color-text: hsl(200, 48%, 43%);
     --color-heading: #111827;
     --color-text-light: #fff;
 
@@ -14,6 +14,7 @@
     --color-background-storico:#d8eef0;
     --color-text-storico:#060d3b;
     --color-background-elements:#50b1ba;
+    --color-button-hover: #17afbd;
 }
 
 #menu-toggle { display: inline-block; }
@@ -111,6 +112,11 @@ footer p {
     width: 92%;
 }
 
+#visualizza-storico:hover {
+    outline: solid 2px var(--color-menu);
+    transform: scale(1.05);
+}
+
 #contenitore-tabella-storico {
     overflow-x: auto;
 }
@@ -182,9 +188,22 @@ footer p {
     padding: 10px;
     border: solid 2px var(--color-menu);
     font-size: large;
+    cursor: pointer;
+}
+
+#filtri-storico > div > button:hover {
+    background-color: var(--color-button-hover);
+    transform: scale(1.05);
+    outline: solid 2px var(--color-menu);
 }
 
 #filtri-storico > div > input, #filtri-storico > div > select {
     padding: 10px;
     border: solid 2px var(--color-menu);
+}
+
+#filtri-storico > div > input:hover, #filtri-storico > div > select:hover {
+    outline: solid 2px var(--color-menu);
+    transform: scale(1.05);
+
 }
